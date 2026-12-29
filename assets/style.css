@@ -319,3 +319,6 @@ footer .fl{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;margi
 
 /* round 5 */
 @media(max-width:860px){.about .ph{display:none}}
+
+/* Clear project answers and consistent business contact details. */
+.faq details{border-bottom:1px solid var(--line);padding:20px 0;max-width:820px}.faq summary{cursor:pointer;font-weight:700;font-size:20px}.faq details p{margin-top:14px;color:var(--ink2);max-width:740px}.business-details{max-width:900px;margin:20px auto;padding:0 24px;font-size:14px;overflow-wrap:anywhere}.business-details a{text-decoration:underline}.faq summary:focus-visible{outline:3px solid var(--orange);outline-offset:5px}
